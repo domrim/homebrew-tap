@@ -1,8 +1,8 @@
 class IpcalcNg < Formula
   desc "Modern IPv4/IPv6 ipcalc tool"
   homepage "https://gitlab.com/ipcalc/ipcalc"
-  url "https://gitlab.com/ipcalc/ipcalc/-/archive/1.2.0/ipcalc-1.2.0.tar.gz"
-  sha256 "f6fc9076d3f1a64d1e050e1d6edd3fd61b91db71d0dfa1d9d184618e81865747"
+  url "https://gitlab.com/ipcalc/ipcalc/-/archive/1.2.1/ipcalc-1.2.1.tar.gz"
+  sha256 "59d6d96340a0bc4e06509a60995a126a10417c5dd4065b010f69f052a0a5c6ba"
   license "GPL-2.0-or-later"
 
   bottle do
