@@ -6,6 +6,13 @@ class Kubelogin < Formula
   license "Apache-2.0"
   head "https://github.com/int128/kubelogin.git", branch: "master"
 
+  bottle do
+    root_url "https://ghcr.io/v2/domrim/tap"
+    manifest_sha256 "f0b051cacc7fd065ce1bc54fa157439a8eeede7e68641fe6bde88766ed74420a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "e092f50dd34ea20afc026fd823c4b9480158873d9ab248b148df5f5d97a55dcf"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "6053fefa4e25aa6691b8506b30970a893a990bd3ba628b7c02c1d3ba8785ac04"
+  end
+
   depends_on "go" => :build
   depends_on "kubernetes-cli" => :test
 
