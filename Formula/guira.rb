@@ -15,8 +15,9 @@ class Guira < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/domrim/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "fcf4dc0ac740246e5bc4f3b96bb79003cf3c20b3fd8291ce7d214e77d0044c80"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "552c88d996cbf1ef9a79fdf27b7718aa45f5cfcbe84376d6c6e19433231b8b6a"
+    manifest_sha256 "e9b5e12d63a735fe560624b7cf3e1e6e3ec9e56b4848f41578afb862df312bd9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "09aace2b2bbcf06377ff3e46663df4ea1945c2f8689c47d1b15b86f659b5005c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "dfd3580bb99018569685f8d0ab4ca7b6f5721c1e25eca0695f0b317797204f95"
   end
 
   depends_on "openjdk"
