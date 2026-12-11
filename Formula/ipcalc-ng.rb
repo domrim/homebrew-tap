@@ -7,8 +7,9 @@ class IpcalcNg < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/domrim/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "dc8039fddacf17dbdf99db612093f953196a1bd401d5e8a9560819e72bdf90cc"
-    sha256 cellar: :any,                 x86_64_linux: "06a768b2062073af7f96f0928372688ea2e68d880b43023902bda662c2bf1e51"
+    manifest_sha256 "b7dc73c1630df262cdd603775195e4ac9e26cfc2431c1b9545f658ecf7e8cadd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "d0a3d5be3e82cc708ab7a627fe0c71989c98ec69df532ecfcb871c99ddefbbb0"
+    sha256 cellar: :any,                 x86_64_linux: "65b8fc47b2f9a27d80d0ea2fa4c2472c479d9da8254139895dd36389d5ddc07a"
   end
 
   depends_on "meson" => :build
