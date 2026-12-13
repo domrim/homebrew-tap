@@ -1,8 +1,8 @@
 class Kituserlookup < Formula
   desc "KIT AD Query Tool"
   homepage "https://gitlab.kit.edu/kit/kit-cert/tools/kituserlookup"
-  url "https://gitlab.kit.edu/kit/kit-cert/tools/kituserlookup/-/archive/v2.6.3/kituserlookup-v2.6.3.tar.gz"
-  sha256 "7ea492a0b5ecdd814f00ab4b55cff402de38ca62b380aee877c0eccfc2a84da2"
+  url "https://gitlab.kit.edu/kit/kit-cert/tools/kituserlookup/-/archive/v2.7.0/kituserlookup-v2.7.0.tar.gz"
+  sha256 "467c687bc5108770f21db1f85edcc43298302ec1bfdae5968c38c00fd58422dc"
   license "MIT"
 
   bottle do
