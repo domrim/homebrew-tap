@@ -7,7 +7,8 @@ class ElementProfiles < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/domrim/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "2337cdb9c5ddec425c6df433cd5f9e671aaa88e984caee404fc6831146e3804b"
+    manifest_sha256 "7db93d441b0c5a23540ecdd491c81ed006dc46884ed9905a2235e45fb98f026b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "599ce4e0fa628509700b23a6c1cd8a3601881bc15950f0a9b2be39a4c3c4c929"
   end
 
   depends_on xcode: :build
