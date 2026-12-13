@@ -7,8 +7,9 @@ class Kituserlookup < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/domrim/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "64eb9bc0109394d59f60208acd23119db92e2cdfc9e0598fec2ec02bbeadb654"
-    sha256 cellar: :any,                 x86_64_linux: "aaed8ae8cc5d736e43d3a01ff21530f712bb861f1fdb093976bd0a2945a56639"
+    manifest_sha256 "abc30b2e02305e3c0d4c1d184823647857c9d3775cf08951b1c259a0ab34ccc9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "b0c068db2c34df6c19631e5ad213bff38261847ce83bd3f43eb0e0022d22e4b9"
+    sha256 cellar: :any,                 x86_64_linux: "c38dfe5df30767e2982b89dd7ff4eafbb09db5286ebc5f84995ef34e16c35698"
   end
 
   depends_on "go" => :build
