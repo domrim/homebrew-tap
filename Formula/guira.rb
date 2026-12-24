@@ -2,8 +2,8 @@ class Guira < Formula
   desc "RA-Oberfläche für den Teilnehmerservice der DFN-PKI"
   homepage "https://blog.pki.dfn.de/tag/guira-releases/"
 
-  url "https://pki.pca.dfn.de/guira/guira-4.4.zip"
-  sha256 "2a02b8f7f635f1baa670324b87e0f3eb760cfbb7c5baefd6f6c960831e992aa4"
+  url "https://pki.pca.dfn.de/guira/guira-4.4.1.zip"
+  sha256 "f06bc9b0028b353a232eb6f1854157af958040fd2cc488656f103fa0867e4d4f"
 
   livecheck do
     url "https://blog.pki.dfn.de/feed/"
